@@ -1,0 +1,1 @@
+{ "name": "spar-modus", "version": "0.1.0", "description": "Schont das Kontingent: Kleinkram beantwortet Haiku, richtige Arbeit das große Modell", "types": "./types/index.d.ts" }
