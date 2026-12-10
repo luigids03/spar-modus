@@ -1,0 +1,7 @@
+﻿{
+  "name": "luigids03",
+  "owner": { "name": "luigids03" },
+  "plugins": [
+    { "name": "spar-modus", "source": "./", "description": "Kurze Fragen an Haiku, Arbeit an das große Modell, mit Spar-Panel und Statuszeile" }
+  ]
+}
